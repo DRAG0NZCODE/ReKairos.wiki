@@ -24,3 +24,5 @@ A: Doesn't work for 15 yet, soon.
 
 Q&A
 ----
+
+Most Q&A’s come from you, so this section will be empty, until questions from you, will end up here!
