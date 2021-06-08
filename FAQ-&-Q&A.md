@@ -21,3 +21,6 @@ A: It's most likely revoked.
 Q: RECENT: Why can't I download ReKairos? Im on iOS 15/ iPadOS 15
 
 A: Doesn't work for 15 yet, soon.
+
+Q&A
+----
